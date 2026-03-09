@@ -1,0 +1,49 @@
+@import "node_modules/react-image-gallery/styles/scss/image-gallery.scss";
+// @import "node_modules/primereact/resources/primereact.min.css";   
+
+@import "abstracts/functions";
+@import "abstracts/mixins";
+@import "abstracts/variables";
+
+@import "base/animations";
+@import "base/base";
+@import "base/typography";
+@import "base/utilities";
+
+@import "components/button";
+@import "components/formblock";
+@import "components/avatar";
+@import "components/banner";
+@import "components/player";
+@import "components/map";
+@import "components/muiFormControl";
+@import "components/spinner";
+
+@import "layout/footer";
+@import "layout/header";
+@import "layout/navigation";
+@import "layout/modal";
+@import "layout/slider";
+@import "layout/react_table";
+
+@import "pages/home";
+@import "pages/pricingPage";
+@import "pages/pricingCard";
+@import "pages/registerPage";
+@import "pages/landingPage";
+@import "pages/loginPage";
+@import "pages/dashboard";
+@import "pages/resetPassword";
+@import "pages/updateProfile";
+@import "pages/contact";
+@import "pages/faq";
+@import "pages/propertDetail";
+@import "pages/installation";
+@import "pages/package";
+@import "pages/pickup";
+@import "pages/orderSummary";
+@import "pages/thankyou";
+@import "pages/appointments";
+@import "pages/unlimitedPhoto.scss";
+@import "pages/advertisement.scss";
+

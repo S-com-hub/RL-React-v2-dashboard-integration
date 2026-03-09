@@ -1,0 +1,247 @@
+
+.appointments-scope {
+  /* appointment.tsx */
+.appointments-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.appointments-list {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  padding-top: 24px; 
+  padding-bottom: 24px;
+}
+
+.appointments-inner {
+  margin-left: auto; 
+  margin-right: auto;
+  padding-left: 16px; 
+  padding-right: 16px;
+}
+.appointment-search-input {
+  margin-bottom: 13px;
+  margin-top: 13px;
+  margin-right: 10px;
+  padding-left: 12px;
+  height: 35px;
+  width: 220px;
+}
+/* Appointment card styles */
+
+.appointment-card-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.appointment-card-paper {
+  flex: 1;
+  padding: 16px;
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+}
+
+.appt-card-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #dee2e6;
+  padding-bottom: 8px;
+}
+
+.appt-caption {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.appt-caption-label {
+  color: #666;
+}
+
+.appt-actions-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #dee2e6;
+  padding-bottom: 1rem;
+}
+
+.appt-action-btn {
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 11px;
+}
+.btn-add-services {
+  background-color: #ff9800;
+}
+.btn-add-services:hover { background-color: #f57c00; }
+.btn-cancel { background-color: #f44336 !important; }
+.btn-cancel:hover { background-color: #d32f2f !important;}
+.btn-hold { background-color: #00bcd4; }
+.btn-hold:hover { background-color: #0097a7; }
+.btn-reschedule { background-color: #4caf50; }
+.btn-reschedule:hover { background-color: #388e3c; }
+
+.appt-services-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 8px;
+  align-items: center;
+}
+
+.appt-services-title {
+  font-weight: 600;
+  color: #666;
+  font-size: 16px;
+}
+
+.appt-service-name {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* ListingCard styles */
+.listing-card {
+  margin-bottom: 32px;
+  background-color: #e9ecef;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+}
+
+.listing-card-content {
+  padding: 24px;
+}
+
+.listing-header {
+  margin-bottom: 24px;
+}
+
+.listing-address {
+  margin-bottom: 8px;
+  color: #333;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+.listing-customer {
+  margin-bottom: 16px;
+  font-size: 16px;
+  color: var(--text-secondary, #6c757d);
+}
+
+.listing-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.listing-btn {
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 8px 24px;
+}
+
+.btn-view { background-color: #2196f3; } 
+.btn-view:hover { background-color: #1976d2; }
+.btn-closes { background-color: #f44336; }
+.btn-closes:hover { background-color: #d32f2f; }
+.btn-access { background-color: #4caf50; }
+.btn-access:hover { background-color: #388e3c; }
+.btn-remove { background-color: black; }
+.btn-remove:hover { background-color: rgba(0,0,0,0.8); }
+
+.appointments-title {
+  margin-bottom: 24px;
+  text-align: center;
+  font-weight: 700;
+  color: #333;
+  background-color: #d6d8db;
+  padding: 16px 0; 
+  font-size: 18px;
+}
+
+.no-appointments {
+  text-align: center;
+  font-style: italic;
+  color: #666;
+  padding: 32px 0;
+}
+
+.appointments-grid {
+  display: grid;
+  gap: 16px;
+}
+@media (min-width: 768px) {
+  .appointments-grid { grid-template-columns: 1fr 1fr; }
+}
+}
+.rl-custom-modal .appointment-services-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 1rem 0;
+}
+
+.rl-custom-modal .appointment-services-container.single-column {
+  justify-content: center;
+}
+
+.rl-custom-modal .services-column {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+}
+
+.rl-custom-modal .two-column .services-column:first-child {
+  border-right: 1px solid #e0e0e0;
+}
+
+.rl-custom-modal .services-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 0.6rem;
+  text-transform: uppercase;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 0.4rem;
+}
+
+.rl-custom-modal .service-item {
+  font-size: 1.8rem;
+  color: #222;
+  margin: 0.3rem 0;
+  line-height: 1.4;
+}
+
+.rl-custom-modal .cancel-btn-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 600px) {
+  .rl-custom-modal .appointment-services-container.two-column {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .rl-custom-modal .two-column .services-column:first-child {
+    border-right: none;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 0.8rem;
+  }
+
+  .rl-custom-modal .services-column {
+    width: 100%;
+  }
+}
+

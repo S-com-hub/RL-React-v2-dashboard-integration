@@ -1,0 +1,17 @@
+export enum ImageUrls {
+    lockbox = 'https://listerimages.s3.us-west-1.amazonaws.com/img/placeholders/supra_lockbox.png',
+    sign = 'https://listerimages.s3.us-west-1.amazonaws.com/img/placeholders/sign-rl.png',
+    rider = 'https://listerimages.s3.us-west-1.amazonaws.com/img/placeholders/rider-rl.png',
+    flyer_tube = 'https://listerimages.s3.us-west-1.amazonaws.com/img/placeholders/flyer_tube.png',
+    flyer_box = 'https://listerimages.s3.us-west-1.amazonaws.com/img/placeholders/flyer_box.png',
+    windchain = 'https://listerimages.s3.us-west-1.amazonaws.com/img/placeholders/wind_chain.png',
+    HFrame='https://listerimages.s3.us-west-1.amazonaws.com/img/placeholders/h_frame_post.png',
+    OTW='https://listerimages.s3.us-west-1.amazonaws.com/img/placeholders/otw_post.png',
+    regular='https://listerimages.s3.us-west-1.amazonaws.com/img/placeholders/regular_post.png',
+    Construction = 'https://listerimages.s3.us-west-1.amazonaws.com/img/placeholders/construction_lockbox.png',
+    Rently = 'https://listerimages.s3.us-west-1.amazonaws.com/img/placeholders/construction_lockbox.png',
+    Supra = 'https://listerimages.s3.us-west-1.amazonaws.com/img/placeholders/supra_lockbox.png',
+    SentriLock='https://gavar.org/wp-content/uploads/2023/12/2285fa_4e3811e800fe4936b4acf63d187fdb06mv2.webp',
+    signs = 'https://listerimages.s3.us-west-1.amazonaws.com/img/placeholders/sign-rl.png',
+    riders = 'https://listerimages.s3.us-west-1.amazonaws.com/img/placeholders/rider-rl.png',
+}

@@ -1,0 +1,377 @@
+@property --flyer-color-primary {
+    syntax: "*";
+    initial-value: black;
+    inherits: true;
+}
+
+@property --flyer-color-secondary {
+    syntax: "*";
+    initial-value: black;
+    inherits: true;
+}
+
+@property --flyer-scale {
+    syntax: "<number>";
+    initial-value: 0.3;
+    inherits: true;
+}
+
+@property --xl-font-size {
+    syntax: "*";
+    initial-value: 84px;
+    inherits: true;
+}
+
+@property --large-font-size {
+    syntax: "*";
+    initial-value: 70px;
+    inherits: true;
+}
+
+@property --regular-font-size {
+    syntax: "*";
+    initial-value: 45px;
+    inherits: true;
+}
+
+@property --address-font-adjustment {
+  syntax: "*";
+    initial-value: 0px;
+    inherits: true;
+}
+
+.flyer-container {
+    width: calc(2620px * var(--flyer-scale));
+    height: calc(3371px * var(--flyer-scale));
+    margin: 0 auto;
+    font-family: Nexa, Arial, sans-serif;
+    position: relative;
+    color: black;
+    background-color: white;
+    @font-face {
+        font-family: 'Nexa';
+        src: url("https://static1.squarespace.com/static/5d017df4f75ebf0001234a76/t/5d16409b90f2ac00018002b5/1561739420145/Nexa-Light.otf");
+    };
+    @font-face {
+        font-family: 'NexaBold';
+        src: url("https://static1.squarespace.com/static/5d017df4f75ebf0001234a76/t/5d163611b9f37d0001ef65a1/1561736722012/Nexa-Bold.otf");
+    }
+
+    .pdf-capture {
+        border: none;
+    }
+}
+
+.main-image {
+    z-index: 1;
+    height: calc(1380px * var(--flyer-scale));
+    overflow: hidden;
+    img {
+        width: 100%;
+        aspect-ratio: 16/9;
+        object-fit: cover;
+    }
+}
+
+.price-text {
+    text-align: center;
+    /*padding: 15px 15px 0;*/
+    /*padding: calc(50px * var(--flyer-scale)) calc(50px * var(--flyer-scale)) 0;*/
+    font-weight: bold;
+    letter-spacing: calc(10px * var(--flyer-scale));
+    font-family: NexaBold,sans-serif;
+    font-size: calc(var(--large-font-size) * var(--flyer-scale));
+    color: var(--flyer-color-primary);
+
+    .price {
+        color: var(--flyer-color-secondary);
+    }
+}
+
+.solo-brokerage-img {
+    max-width: calc(1000px * var(--flyer-scale));
+    object-fit: contain;
+    padding-right: calc(50px * var(--flyer-scale));
+}
+
+.listing-address {
+    font-family: NexaBold,sans-serif;
+    font-size: calc((var(--xl-font-size) + var(--address-font-adjustment))* var(--flyer-scale));
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.listing-details {
+    display: flex;
+    justify-content: space-around;
+    padding: calc(40px * var(--flyer-scale));
+
+    .detail {
+        text-align: center;
+        font-size: calc(var(--regular-font-size) * var(--flyer-scale));
+        svg {
+            margin-right: 5px;
+        }
+        img {
+            height: calc(100px * var(--flyer-scale));
+        }
+    }
+}
+
+.flyer-description {
+    padding: calc(34px * var(--flyer-scale)) calc(150px * var(--flyer-scale));
+    font-size: calc(40px * var(--flyer-scale));
+    line-height: 1.5;
+    height: calc(610px * var(--flyer-scale));
+    word-break: break-word; 
+  }
+
+.flyer-description * {
+    font-size: inherit !important;
+}
+
+.flyer-footer {
+    display: flex;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    .left {
+        float: left;
+        background-color: var(--flyer-color-primary);
+        width: 50%;
+        height: calc(77px * var(--flyer-scale));
+    }
+    .right {
+        float: right;
+        background-color: var(--flyer-color-secondary);
+        width: 50%;
+        height: calc(77px * var(--flyer-scale));
+    }
+}
+
+.secondary-images {
+    display: flex;
+    column-gap: calc(22px * var(--flyer-scale));
+
+    img {
+        width: calc(32.78%);
+        aspect-ratio: 16/8;
+        object-fit: cover;
+        object-position: center;
+    }
+}
+
+.contact-information {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: calc(22px * var(--flyer-scale));
+    align-items: center;
+    bottom: calc(125px * var(--flyer-scale));
+    position: absolute;
+    width: 100%;
+
+    .first-col {
+        display: grid;
+        grid-template-columns: 1fr 3fr;
+        padding-left: calc(50px * var(--flyer-scale));
+    }
+
+    .agent-info {
+        text-align: left;
+        position: relative;
+
+        h3 {
+            margin: 0;
+            font-size: calc(50px * var(--flyer-scale));
+        }
+        .with-license-number p {
+            font-size: calc(35px * var(--flyer-scale));
+        }
+        p {
+            margin: calc(13px * var(--flyer-scale)) 0;
+            font-size: calc(40px * var(--flyer-scale));
+        }
+
+        .agent-name {
+            color: var(--flyer-color-primary);
+            font-family: NexaBold, sans-serif;
+            font-size: calc(60px * var(--flyer-scale));
+        }
+
+        .real-estate-logos {
+            height: calc(100px * var(--flyer-scale));
+            object-fit: contain;
+            align-self: end;
+            position: absolute;
+            right: 0;
+            bottom: 0;
+
+            img {
+                height: 100%;
+            }
+        }
+    }
+
+    .contact-phone {
+        text-align: right;
+        font-size: calc(var(--xl-font-size) * var(--flyer-scale));
+        font-weight: bold;
+        color: var(--flyer-color-secondary);
+        right: calc(140px * var(--flyer-scale));
+        position: absolute;
+
+        .icon {
+            font-size: calc(120px * var(--flyer-scale));
+        }
+    }
+
+    img {
+        height: calc(300px * var(--flyer-scale));
+    }
+    .agent-headshot {
+        z-index: 2;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        img {
+            padding: calc(10px * var(--flyer-scale));
+            border: 1px solid lightgray;
+        }
+    }
+    .with-license-number .icon {
+        font-size: calc(60px * var(--flyer-scale));
+    }
+    .icon {
+        color: var(--flyer-color-primary);
+        font-size: calc(80px * var(--flyer-scale));
+    }
+    .agent-brokerage {
+        position: relative;
+        display: flex;
+        justify-content: center;
+
+        img {
+            height: calc(350px * var(--flyer-scale));
+            max-height: fit-content;
+        }
+    }
+}
+
+.co-contact-information {
+    display: flex;
+    align-items: center;
+    height: calc(470px * var(--flyer-scale));
+    grid-template-columns: 2fr 1fr 2fr;
+
+    .icon {
+        color: var(--flyer-color-primary);
+        font-size: calc(60px * var(--flyer-scale));
+    }
+
+    .left-column {
+        display: flex;
+        flex-direction: row;
+        width: 40%;
+        justify-content: start;
+        align-items: center;
+
+        .agent-info {
+            text-align: left;
+            margin-left: calc(55px * var(--flyer-scale));
+        }
+
+        img {
+            margin-left: calc(60px * var(--flyer-scale));
+        }
+    }
+
+    .center-column {
+        display: flex;
+        flex-direction: column;
+        width: calc(500px * var(--flyer-scale));
+        justify-content: center;
+        object-fit: contain;
+
+
+        .agent-brokerage img {
+            height: auto;
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            margin: 0;
+            border: none;
+        }
+
+        .real-estate-logos {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            height: calc(100px * var(--flyer-scale));
+            object-fit: contain;
+
+            img {
+                height: 100%;
+                border: none;
+            }
+        }
+    }
+
+    .right-column {
+        display: flex;
+        flex-direction: row;
+        width: 40%;
+        justify-content: end;
+        align-items: center;
+
+        .agent-info {
+            text-align: right;
+            margin-right: calc(55px * var(--flyer-scale));
+        }
+
+        img {
+            margin-right:calc(60px * var(--flyer-scale));
+        }
+    }
+
+    .agent-info {
+        /*margin-left: calc(67px * var(--flyer-scale));*/
+
+        h3 {
+            margin: 0;
+            font-size: calc(50px * var(--flyer-scale));
+        }
+
+        p {
+            margin: 5px 0;
+            font-size: calc(40px * var(--flyer-scale));
+        }
+
+        .agent-name {
+            color: var(--flyer-color-primary);
+            font-family: NexaBold, sans-serif;
+        }
+    }
+    img {
+        height: calc(300px * var(--flyer-scale));
+        object-fit: contain;
+        padding: calc(10px * var(--flyer-scale));
+        border: 1px solid lightgray;
+        background-color: white;
+        z-index: 2;
+    }
+
+    .agent-brokerage {
+        height: calc(325px * var(--flyer-scale));
+        width: calc(450px * var(--flyer-scale));
+        margin: auto;
+        display: flex;
+        justify-content: center;
+    }
+}
+
+.with-license-number {
+    font-size: calc(35px * var(--flyer-scale));
+}

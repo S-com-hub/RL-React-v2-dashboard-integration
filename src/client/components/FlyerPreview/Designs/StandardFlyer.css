@@ -1,0 +1,82 @@
+.standard-flyer {
+    .main-image {
+        z-index: 1;
+        img {
+            height: calc(1526px * var(--flyer-scale));
+        }
+    }
+
+    .price-text {
+        text-align: left;
+        padding: 0;
+
+        .price {
+            color: var(--flyer-color-secondary);
+            font-size: calc(130px * var(--flyer-scale));
+        }
+    }
+
+    .flyer-description {
+        padding: 0;
+    }
+    .listing-details {
+        height: 100%;
+        width: 100%;
+        display: grid;
+        row-gap: calc(50px * var(--flyer-scale));
+        padding-top: 10px;
+
+        .detail {
+            width: calc(600px * var(--flyer-scale));
+            display: block;
+            text-align: right;
+            svg {
+                margin-right: 5px;
+            }
+            img {
+                float: left;
+            }
+        }
+    }
+    .info-section {
+        background-color: #F3F3F3;
+        z-index: 3;
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: calc(54px * var(--flyer-scale));
+        width: 100%;
+        height: calc(1190px * var(--flyer-scale));
+        padding: calc(65px * var(--flyer-scale));
+        margin-bottom: calc(23px * var(--flyer-scale));
+    }
+    .left-info-section {
+        /*padding: calc(54px * var(--flyer-scale));*/
+        display: flex;
+        flex-direction: column;
+    }
+    .right-info-section {
+        /* Padding for content */
+        /*padding: calc(54px * var(--flyer-scale)) calc(54px * var(--flyer-scale)) calc(54px * var(--flyer-scale)) 0;*/
+        display: flex;
+        flex-direction: column;
+    }
+    .overlay-section {
+        padding-left:  calc(100px * var(--flyer-scale));
+        padding-right: calc(100px * var(--flyer-scale));
+        position: relative;
+        top: calc(-210px * var(--flyer-scale));
+        margin-bottom: calc(45px * var(--flyer-scale));
+    }
+
+    .secondary-images {
+        img {
+            aspect-ratio: 16/9;
+        }
+    }
+
+    .co-contact-information {
+        position: relative;
+        top: calc(-210px * var(--flyer-scale));
+        height: calc(340px* var(--flyer-scale));
+    }
+}

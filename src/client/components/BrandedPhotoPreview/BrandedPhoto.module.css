@@ -1,0 +1,291 @@
+:root {
+    --bp-container-width: 3670px;
+    --bp-container-height: 2471px;
+    --bp-scale: .3;
+    --bp-base-background-height: 300px;
+    --bp-name-banner-height: 190px;
+
+    --bp-agent-photo-width: 472px;
+    --bp-agent-photo-height: 412px;
+    --bp-agent-photo-top: 1855px;
+    --bp-agent-photo-left: 101px;
+}
+.container-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif, serif;
+}
+
+.photo-container {
+    position: relative;
+    border: 1px #c8c8c8 solid;
+    width: calc(var(--bp-container-width) * var(--bp-scale));
+    height: calc(var(--bp-container-height) * var(--bp-scale));
+}
+
+.main-image {
+    width: calc((var(--bp-container-width) * var(--bp-scale)) - 1px);
+    object-fit: contain;
+}
+.co-lister.color-layer {
+    height: calc(629px * var(--bp-scale));
+    background: linear-gradient(to right, red, transparent, red);
+}
+.color-layer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: calc(487px * var(--bp-scale));
+    width: 100%;
+    z-index: 1;
+}
+.overlay-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 2;
+}
+
+.solo-brokerage-img {
+    max-width: calc(920px * var(--bp-scale));
+    object-fit: contain;
+}
+
+.agent-brokerage {
+    position: absolute;
+    z-index: 3;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    height: calc(301px * var(--bp-scale));
+
+    img {
+        height: 100%;
+    }
+}
+
+.information .agent-headshot {
+    position: absolute;
+    top: calc(var(--bp-agent-photo-top) * var(--bp-scale));
+    left: calc(var(--bp-agent-photo-left) * var(--bp-scale));
+    width: calc(var(--bp-agent-photo-width) * var(--bp-scale));
+    z-index: 3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(570px * var(--bp-scale));
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        /*padding: calc(15px * var(--bp-scale));*/
+        /*border: 1px solid lightgray;*/
+        /*background-color: white;*/
+    }
+}
+
+.information {
+    position: absolute;
+    z-index: 3;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    .agent-name {
+        position: absolute;
+        top: calc(1980px * var(--bp-scale));
+        left: calc(630px * var(--bp-scale));
+        font-size: calc(11em * var(--bp-scale));
+        color: white;
+        font-weight: bold;
+    }
+
+    .agent-phone {
+        position: absolute;
+        top: calc(2175px * var(--bp-scale));
+        left: calc(2505px * var(--bp-scale));
+        font-size: calc(13em * var(--bp-scale));
+        /*font-weight: bold;*/
+    }
+
+    .agent-info-box {
+        position: absolute;
+        top: calc(2175px * var(--bp-scale));
+        left: calc(630px * var(--bp-scale));
+        width: calc(900px * var(--bp-scale));
+        font-size: calc(5em * var(--bp-scale));
+    }
+}
+
+.real-estate-logos {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+
+    img {
+        width: calc(100px * var(--bp-scale));
+    }
+}
+
+.co-lister-information {
+    position: absolute;
+    z-index: 3;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    img {
+        width: 100%;
+        -o-object-fit: contain;
+        object-fit: contain;
+    }
+
+    .agent-brokerage {
+        height: calc(411px * var(--bp-scale));
+        transform: translateX(-58%);
+        max-width: calc(430px * var(--bp-scale));
+    }
+
+    .primary-name {
+        position: absolute;
+        top: calc(1847px * var(--bp-scale));
+        left: calc(644px * var(--bp-scale));
+        font-size: calc(120px * var(--bp-scale));
+        font-weight: bold;
+        color: white;
+    }
+
+    .primary-headshot {
+        width: calc(500px * var(--bp-scale));
+        height: calc(667px * var(--bp-scale));
+        /*background-color: white;*/
+        position: absolute;
+        top: calc(1747px * var(--bp-scale));
+        left: calc(67px * var(--bp-scale));
+        overflow: hidden;
+        display: flex;
+    }
+
+    .primary-info-box {
+        position: absolute;
+        top: calc(2100px * var(--bp-scale));
+        left: calc(767px * var(--bp-scale));
+        line-height: 1.2;
+        width: calc(800px * var(--bp-scale));
+        height: calc(334px * var(--bp-scale));
+        font-size: calc(67px * var(--bp-scale));
+
+        .agent-phone {
+            font-size: calc(80px * var(--bp-scale));
+            font-weight: bold;
+        }
+    }
+
+    .secondary-info-box {
+        position: absolute;
+        top: calc(2100px * var(--bp-scale));
+        left: calc(2050px * var(--bp-scale));
+        line-height: 1.2;
+        width: calc(800px * var(--bp-scale));
+        height: calc(334px * var(--bp-scale));
+        font-size: calc(67px * var(--bp-scale));
+
+        .agent-phone {
+            font-size: calc(80px * var(--bp-scale));
+            font-weight: bold;
+        }
+    }
+
+    .secondary-name {
+        position: absolute;
+        top: calc(1847px * var(--bp-scale));
+        right: calc(654px * var(--bp-scale));
+        font-size: calc(120px * var(--bp-scale));
+        font-weight: bold;
+        color: white;
+    }
+
+    .secondary-headshot {
+        width: calc(500px * var(--bp-scale));
+        height: calc(667px * var(--bp-scale));
+        /*background-color: white;*/
+        position: absolute;
+        top: calc(1747px * var(--bp-scale));
+        left: calc(3087px * var(--bp-scale));
+        overflow: hidden;
+        display: flex;
+    }
+}
+
+.edit-form {
+    box-shadow: 10px 10px 102px -60px rgba(0,0,0,1);
+    border-radius: .5rem;
+    border: 1px solid #dcdcdc;
+    padding: 1rem;
+    z-index: 5;
+    position: relative;
+    width: 450px;
+    background-color: white;
+}
+
+.left-text-squash {
+    -webkit-transform-origin: left;
+    -moz-transform-origin: left;
+    -ms-transform-origin: left;
+    -o-transform-origin: left;
+    transform-origin: left;
+}
+
+.right-text-squash {
+    -webkit-transform-origin: right;
+    -moz-transform-origin: right;
+    -ms-transform-origin: right;
+    -o-transform-origin: right;
+    transform-origin: right;
+}
+
+.squash1 {
+    -webkit-transform: scaleX(.9);
+    -moz-transform: scaleX(.9);
+    -ms-transform: scaleX(.9);
+    -o-transform: scaleX(.9);
+    transform: scaleX(.9);
+}
+
+.squash2 {
+    -webkit-transform: scaleX(.8);
+    -moz-transform: scaleX(.8);
+    -ms-transform: scaleX(.8);
+    -o-transform: scaleX(.8);
+    transform: scaleX(.8);
+}
+
+.squash3 {
+    -webkit-transform: scaleX(.7);
+    -moz-transform: scaleX(.7);
+    -ms-transform: scaleX(.7);
+    -o-transform: scaleX(.7);
+    transform: scaleX(.7);
+}
+
+.squash4 {
+    -webkit-transform: scaleX(.6);
+    -moz-transform: scaleX(.6);
+    -ms-transform: scaleX(.6);
+    -o-transform: scaleX(.6);
+    transform: scaleX(.6);
+}
+
+.squash5 {
+    -webkit-transform: scaleX(.5);
+    -moz-transform: scaleX(.5);
+    -ms-transform: scaleX(.5);
+    -o-transform: scaleX(.5);
+    transform: scaleX(.5);
+}

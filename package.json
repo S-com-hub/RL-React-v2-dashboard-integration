@@ -1,0 +1,139 @@
+{
+  "name": "my-app",
+  "version": "0.3.3",
+  "private": true,
+  "dependencies": {
+    "@builder.io/dev-tools": "^1.7.5",
+    "@builder.io/react": "^8.2.6",
+    "@builder.io/sdk": "^6.1.2",
+    "@dnd-kit/core": "^6.3.1",
+    "@dnd-kit/sortable": "^10.0.0",
+    "@emotion/react": "^11.10.5",
+    "@emotion/styled": "^11.10.5",
+    "@hookform/error-message": "^2.0.1",
+    "@hookform/resolvers": "^2.9.8",
+    "@iframe-resizer/react": "^5.0.2",
+    "@listerassister/rl-design-library": "^1.0.43",
+    "@mui/icons-material": "^5.10.15",
+    "@mui/lab": "^5.0.0-alpha.169",
+    "@mui/material": "^5.10.15",
+    "@mui/x-date-pickers": "^5.0.1",
+    "@react-google-maps/api": "^2.13.1",
+    "@react-pdf/renderer": "^3.1.12",
+    "@sentry/react": "^8.37.1",
+    "@tanstack/react-query": "^4.10.3",
+    "@testing-library/jest-dom": "^5.16.5",
+    "@testing-library/react": "^14.2.2",
+    "@types/autosuggest-highlight": "^3.2.0",
+    "@types/draftjs-to-html": "^0.8.1",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@types/react-image-gallery": "^1.0.5",
+    "@types/react-redux": "^7.1.24",
+    "@u-wave/react-vimeo": "^0.9.10",
+    "antd": "^5.15.3",
+    "autosuggest-highlight": "^3.3.4",
+    "axios": "^1.6.8",
+    "bootstrap": "^5.2.1",
+    "cors": "^2.8.5",
+    "csv-file-validator": "^2.1.0",
+    "date-fns": "^2.29.3",
+    "dayjs": "^1.11.9",
+    "draft-js": "^0.11.7",
+    "draftjs-to-html": "^0.9.1",
+    "export-to-csv": "^0.2.1",
+    "history": "^5.3.0",
+    "html2canvas": "^1.4.1",
+    "iframe-resizer": "^4.4.2",
+    "jspdf": "^2.5.2",
+    "lodash": "^4.17.21",
+    "multiselect-react-dropdown": "^2.0.25",
+    "primereact": "^9.6.2",
+    "react": "^18.0.0",
+    "react-acceptjs": "^0.4.0",
+    "react-bootstrap": "2.10.2",
+    "react-bootstrap-icons": "^1.11.4",
+    "react-dom": "^18.0.0",
+    "react-draft-wysiwyg": "^1.15.0",
+    "react-dropzone": "^14.2.3",
+    "react-dropzone-uploader": "^2.11.0",
+    "react-geocode": "^0.2.3",
+    "react-hook-form": "7.52.1",
+    "react-icons": "^4.12.0",
+    "react-image-crop": "^10.0.7",
+    "react-image-gallery": "1.3.0",
+    "react-number-format": "^5.2.2",
+    "react-redux": "^8.0.2",
+    "react-router-dom": "^6.3.0",
+    "react-scripts": "5.0.1",
+    "react-select": "^5.5.4",
+    "react-select-async-paginate": "^0.7.0",
+    "react-table": "^7.8.0",
+    "react-toastify": "^9.0.1",
+    "redux": "^4.2.0",
+    "redux-devtools-extension": "^2.13.9",
+    "redux-persist": "^6.0.0",
+    "redux-thunk": "^2.4.1",
+    "reselect": "^4.1.6",
+    "rsuite": "^5.67.0",
+    "styled-components": "^6.1.13",
+    "suneditor-react": "^3.6.1",
+    "typescript": "^4.9.4",
+    "video-react": "^0.16.0",
+    "web-vitals": "^2.1.4",
+    "yup": "^0.32.11"
+  },
+  "scripts": {
+    "build:css": "node-sass src/styles/sass -o src/ ",
+    "watch:css": "npm run build:css && node-sass src/styles/sass -o src/ -w -r",
+    "start:ts": "cross-env PORT=4200 HTTPS=true react-scripts start",
+    "start": "npm-run-all -p watch:css start:ts",
+    "start:staging": "cross-env NODE_ENV=staging npm-run-all -p watch:css start:ts",
+    "build:ts": "react-scripts build",
+    "build": "cross-env PUBLIC_URL=/ NODE_ENV=production npm-run-all build:*",
+    "test": "react-scripts test --env=jsdom",
+    "eject": "react-scripts eject",
+    "watch": "npm-watch"
+  },
+  "watch": {
+    "build": {
+      "patterns": [
+        "src"
+      ],
+      "extensions": "js,jsx"
+    }
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@hookform/devtools": "^4.3.1",
+    "@types/google.maps": "^3.50.1",
+    "@types/node-sass": "^4.11.3",
+    "cross-env": "^7.0.3",
+    "node-sass": "^9.0.0",
+    "npm-run-all": "^4.1.5",
+    "npm-watch": "^0.11.0",
+    "react-video-thumbnail": "^0.1.3"
+  },
+  "engines": {
+    "node": "^20.11.1",
+    "npm": "^10.2.4"
+  },
+  "homepage": "."
+}

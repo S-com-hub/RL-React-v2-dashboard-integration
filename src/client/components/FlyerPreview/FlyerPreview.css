@@ -1,0 +1,30 @@
+.image-grid-item{
+    img {
+        width: 100%;
+        border: 1px #aaaaaa solid;
+        border-radius: 5px;
+        padding: 5px;
+        background-color: white;
+    }
+}
+
+/*.image-grid-item:hover{*/
+/*    scale: 1.2;*/
+/*}*/
+
+.image-grid {
+    padding: 5px;
+}
+
+.image-grid-item-container {
+    position: relative;
+
+    .btn-close {
+        position: absolute;
+        top: 0;
+        right: 0;
+        background-color: red;
+        color: white;
+        z-index: 1;
+    }
+}
